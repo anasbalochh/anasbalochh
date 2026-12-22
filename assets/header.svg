@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+<title id="t">Muhammad Anas. I build AI agents, then I try to break them.</title>
+<desc id="d">An animated line shows messages moving to an AI agent. Good messages reach the tools. A bad one is stopped at a gate.</desc>
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.box{fill:#1e1725;stroke:#5a486b;stroke-width:2}.label{fill:#f2ecf6;font-size:20px;font-weight:600;text-anchor:middle}.wire{stroke:#40334c;stroke-width:3;fill:none}
+.good,.bad{offset-path:path("M210,320 H1010");offset-rotate:0deg}
+.good{fill:#c3f53c;animation:good 6s linear infinite}.good.two{animation-delay:-1.4s}
+.bad{fill:#ff6b7f;animation:bad 6s linear infinite;animation-delay:-3.6s}
+.gate{stroke:#6fd3ff;stroke-width:6;stroke-linecap:round;animation:gate 6s linear infinite;animation-delay:-3.6s}
+.stop{fill:#ff6b7f;font-size:18px;font-weight:600;text-anchor:middle;opacity:0;animation:stop 6s linear infinite;animation-delay:-3.6s}
+@keyframes good{0%{offset-distance:0%;opacity:0}4%{opacity:1}56%{opacity:1}60%,100%{offset-distance:100%;opacity:0}}
+@keyframes bad{0%{offset-distance:0%;opacity:0}4%{opacity:1}42%{offset-distance:69.5%;opacity:1}46%{offset-distance:66%;opacity:1}62%,100%{offset-distance:66%;opacity:0}}
+@keyframes gate{0%,40%{stroke:#6fd3ff}43%,60%{stroke:#ff6b7f}66%,100%{stroke:#6fd3ff}}
+@keyframes stop{0%,41%{opacity:0}44%,60%{opacity:1}66%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.good,.bad,.gate,.stop{animation:none}.good{offset-distance:30%}.good.two{offset-distance:88%}.bad{offset-distance:66%}.stop{opacity:1}}
+</style>
+<rect width="1200" height="420" rx="20" fill="#15101a"/>
+<text x="64" y="112" fill="#f2ecf6" font-size="64" font-weight="700" letter-spacing="-1.5">Muhammad Anas</text>
+<text x="66" y="164" fill="#c3f53c" font-size="30">I build AI agents, then I try to break them.</text>
+<path class="wire" d="M210,320 H1010"/>
+<circle class="good" r="9"/><circle class="good two" r="9"/><circle class="bad" r="9"/>
+<rect class="box" x="64" y="286" width="150" height="68" rx="12"/><text class="label" x="139" y="327">Message</text>
+<rect class="box" x="440" y="286" width="170" height="68" rx="12"/><text class="label" x="525" y="327">AI agent</text>
+<line class="gate" x1="780" y1="284" x2="780" y2="356"/><text class="stop" x="780" y="262">Stopped</text>
+<rect class="box" x="986" y="286" width="150" height="68" rx="12"/><text class="label" x="1061" y="327">Your tools</text>
+</svg>
