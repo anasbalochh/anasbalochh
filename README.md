@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Muhammad Anas, LLM Agent Engineer at MSAK IT HUB in Islamabad. Builds LLM agents, voice agents and RAG systems. Certified in LLM security.">
+<img src="assets/code-header.svg" width="100%" alt="Muhammad Anas, LLM Agent Engineer at MSAK IT HUB in Islamabad. Builds LLM agents, voice agents and RAG systems. Certified in LLM security.">
 
 I build LLM agents that use real tools: they answer calls, qualify leads and work inside a CRM. Then I attack them, because anyone who can message an agent can try to give it orders.
 
