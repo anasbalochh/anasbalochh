@@ -88,4 +88,15 @@ scamdial demo
 npx github:anasbalochh/poisonpath my-workflow.json
 ```
 
+## Free tools for your code
+
+- **[timezone-audit-skill](https://github.com/anasbalochh/timezone-audit-skill)**: do your tests pass on 31 January? Run them on difficult days and in other time zones.
+- **[stripe-audit-skill](https://github.com/anasbalochh/stripe-audit-skill)**: find the Stripe bugs that lose money. In my test it found 17, 15 and 15 of 23 planted bugs, and the same agent without it 7, 5 and 5.
+- **[error-handling-audit-skill](https://github.com/anasbalochh/error-handling-audit-skill)**: find the errors that your code hides.
+- **[database-audit-skill](https://github.com/anasbalochh/database-audit-skill)**: find open tables, dangerous migrations and slow queries in PostgreSQL or Supabase.
+- **[test-audit-skill](https://github.com/anasbalochh/test-audit-skill)**: find the tests that can't catch a bug.
+- **[github-pr-screenshots](https://github.com/anasbalochh/github-pr-screenshots)**: put screenshots into pull request comments, from Actions, bots and agents.
+
+The audits are skills for Claude Code, Codex and other coding agents.
+
 <img src="assets/border.svg" width="100%" alt="">
