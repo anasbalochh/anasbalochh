@@ -88,6 +88,10 @@ scamdial demo
 npx github:anasbalochh/poisonpath my-workflow.json
 ```
 
+## For students
+
+**[Are the references in your assignment real?](https://anasbalochh.github.io/fake-reference-checker/)** AI tools invent papers that sound right. Drop your Word file on the page and see which references exist. Free, no account. ([Code](https://github.com/anasbalochh/fake-reference-checker))
+
 ## Free tools for your code
 
 - **[timezone-audit-skill](https://github.com/anasbalochh/timezone-audit-skill)**: do your tests pass on 31 January? Run them on difficult days and in other time zones.
